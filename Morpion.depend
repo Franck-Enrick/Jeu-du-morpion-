@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1738189892 source:c:\users\titifriti\documents\3il\2023-2024\matières\langage c\prepavogt\jeuboules\morpion\main.c
+	<stdio.h>
+	<stdlib.h>
+	<SDL2/SDL.h>
+
+1738242536 source:c:\users\hp\documents\morpion\morpion\main.c
+	<stdio.h>
+	<stdlib.h>
+	<SDL2/SDL.h>
+
